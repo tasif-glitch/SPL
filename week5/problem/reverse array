@@ -1,0 +1,37 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+void mainarray(int array[],int n){
+printf("Main Array: ");
+    for(int i=0;i<n;i++){
+        printf(" %d", array[i]);
+}
+}
+void reversearray(int array[],int n){
+    int temp;
+    int opposite_index;
+
+for (int i=0;i<n/2;i++){
+    opposite_index=n-i-1;
+    temp=array[i];
+    array[i]=array[opposite_index];
+    array[opposite_index]=temp;}
+
+printf("\nReverse Array: ");
+ for (int i=0;i<n;i++){
+    printf("%d ", array[i]);
+ }
+
+}
+int main()
+{
+    int array[]={1,2,3,4,5};
+    int length=sizeof(array)/sizeof(array[0]);
+
+    mainarray(array,length);
+    reversearray(array,length);
+
+
+
+    return 0;
+}
